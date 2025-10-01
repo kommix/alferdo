@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Alferdo Example",
+    "slug": "alferdo-example",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.kommix.alferdo.example"
+    },
+    "android": {
+      "package": "com.kommix.alferdo.example"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
